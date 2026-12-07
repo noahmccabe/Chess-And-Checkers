@@ -1,0 +1,8 @@
+{
+  "name": "Chess and Checkers",
+  "short_name": "Chess",
+  "start_url": "./game.html",
+  "display": "standalone",
+  "background_color": "#0f111a",
+  "theme_color": "#0f111a"
+}
